@@ -2,7 +2,7 @@
 
 **Streamtopia** is a premium multimedia platform for Movies, Audio Books, and IPTV, featuring a modern UI and powerful admin dashboard.
 
-> 🎓 **2nd Year Integrated Project (2022) - ESPRIT**
+> 🎓 **2nd Year Integrated Project (2023) - ESPRIT**
 
 ---
 
